@@ -35,7 +35,7 @@
     .then(function(r){ if(!r.ok) throw 0; return r.text(); })
     .then(function(u){
       u=u.trim();
-      if(!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com\/?$/.test(u)) throw 0;
+      if(!/^https:\/\/[a-z0-9-]+\.(trycloudflare\.com|ngrok-free\.dev|ngrok-free\.app)\/?$/.test(u)) throw 0;
       msg.innerHTML='root@ctflab:~$ <b>./connect</b> — ulanmoqda...';
       extra.innerHTML='<a class="go" href="'+u+'">Platformaga kirish</a>';
       setTimeout(function(){ location.replace(u); },600);
